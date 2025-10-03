@@ -1,0 +1,40 @@
+{
+"currency": "€",
+"products": [
+{
+"SKU": "4785479645",
+"title": "Xiaomi Redmi Buds 6",
+"price": "14.99"
+},
+{
+"SKU": "0K3QOSOV4V",
+"title": "iPhone 17 Pro",
+"price": "1938.99"
+},
+{
+"SKU": "TGD5XORY1L",
+"title": "Cable USB",
+"price": "9.99"
+},
+{
+"SKU": "IOKW9BQ9F3",
+"title": "Protector cristal",
+"price": "10.99"
+},
+{
+"SKU": "IRTE9TW5H1",
+"title": "Samsung S3 2022",
+"price": "598.99"
+},
+{
+"SKU": "1478545697",
+"title": "Xiaomi 16 Pro",
+"price": "299.99"
+},
+{
+"SKU": "TUTY7EW9L3",
+"title": "Apple AirPods 4",
+"price": "149.99"
+}
+]
+}
